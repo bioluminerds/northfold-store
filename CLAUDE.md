@@ -1,8 +1,8 @@
-# Northfold store
+# Fabrixa (Fashion and Sourcing)
 
-- What: single-page clothing store (vanilla HTML/CSS/JS in `index.html`, no build step). Products in the `P` array; cart and wishlist in localStorage (`nf_` keys).
-- Style: warm off-white, big bold display type, glassy cards, rounded photos; light/dark tokens on `:root`; works at 390px with no horizontal scroll.
-- Done: hero collage, virtual fitting room (coverflow cards, tap to swap the model photo with a scan-line wipe, full-look strip), category tiles, filters/sort/search, product modal, bag and wishlist drawers, 29 products.
-- Fitting room shows each item's own model photo; models differ per item, it does not composite garments onto one body.
-- Images: `img/p<n>.webp` (800px, q74), all from Unsplash under the Unsplash License (free commercial use, no attribution required). Photo IDs per product are in `CREDITS.md`.
-- Avoid branded/logo items when replacing photos.
+- What: one-page company site for Fabrixa, an apparel sourcing company in Dhaka. Vanilla HTML/CSS/JS in `index.html`, no build step. Served by GitHub Pages.
+- Layout modelled on padmatextiles.com (structure and feel only): full-bleed split hero, two-column intro, MISSION/VISION outlined vertical words with red rules, product-type word wall, process steps, compliance list, connect + map, photo footer. All copy and images are our own; never copy Padma text, logos or client lists.
+- Brand: red accent #d71920 (from the Fabrixa logo), cream #fffbf5, Nunito Sans 900 headings, Oswald for the logo wordmark.
+- EN/Bengali toggle: `data-i` keys, Bengali strings in the `BN` object.
+- Messenger: set `FB_PAGE` in the script to the Facebook page username; until then buttons open a Facebook search for Fabrixa.
+- Images: `img/p<n>.webp`, Unsplash License, IDs in `CREDITS.md`. The old Northfold store page is in git history (commit e389d20).
