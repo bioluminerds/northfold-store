@@ -265,7 +265,7 @@ footer h3 a:hover{color:var(--accent)}
   <div class="cards" id="cards"></div>
  </div>
 </section>
-<div class="modal" id="modal"><div class="mbox"><button class="x" id="mx" aria-label="Close">×</button><img id="mi" alt=""><div class="d"><small class="card" style="all:unset;color:var(--accent);font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase" id="mc"></small><h3 id="mn"></h3><p id="md" style="font-size:14px"></p><ul id="ms"></ul><a class="btn" id="mq" target="_blank" rel="noopener" data-i="enq">Ask about this product</a></div></div></div>
+<div class="modal" id="modal"><div class="mbox"><button class="x" id="mx" aria-label="Close">×</button><img id="mi" alt=""><div class="d"><small class="card" style="all:unset;color:var(--accent);font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase" id="mc"></small><h3 id="mn"></h3><p id="md" style="font-size:14px"></p><ul id="mspec"></ul><a class="btn" id="mq" target="_blank" rel="noopener" data-i="enq">Ask about this product</a></div></div></div>
 
 <section class="process" id="manufacture">
  <div class="wrap">
@@ -344,7 +344,7 @@ function drawCards(){cardsEl.innerHTML=PRODUCTS.map((p,i)=>(!p.missing&&(cur=="A
  cardsEl.querySelectorAll('img').forEach(im=>im.onerror=()=>{const k=+im.closest('.card').dataset.k;PRODUCTS[k].missing=true;im.closest('.card').remove();if(!PRODUCTS.some(q=>q.cat==cur&&!q.missing))cur="All";drawTabs();});}
 tabsEl.onclick=e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;drawTabs();drawCards();};
 cardsEl.onclick=e=>{const c=e.target.closest('.card');if(!c)return;const p=PRODUCTS[+c.dataset.k];
- mi.src=p.img;mi.alt=p.name;mc.textContent=p.cat;mn.textContent=p.name;md.textContent=p.desc;ms.innerHTML=p.specs.map(x=>`<li>${x}</li>`).join('');mq.href=msUrl;modal.classList.add('open');};
+ mi.src=p.img;mi.alt=p.name;mc.textContent=p.cat;mn.textContent=p.name;md.textContent=p.desc;mspec.innerHTML=p.specs.map(x=>`<li>${x}</li>`).join('');mq.href=msUrl;modal.classList.add('open');};
 const modal=document.getElementById('modal');
 document.getElementById('mx').onclick=()=>modal.classList.remove('open');
 modal.onclick=e=>{if(e.target===modal)modal.classList.remove('open');};
