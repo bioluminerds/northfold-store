@@ -2,4 +2,4 @@
 
 All product photos are from mondaybd.com (MONDAY Clothing), the client's own brand, used with the client's permission. Files in `img/mb/` are named by the mondaybd.com product id.
 
-Cap photos (`img/mb/cap1-4.webp`) were supplied by Fabrixa.
+Cap photos (`img/mb/cap1-7.webp`) were supplied by Fabrixa.
