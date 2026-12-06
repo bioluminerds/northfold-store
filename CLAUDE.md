@@ -5,4 +5,4 @@
 - Brand: red accent #d71920 (from the Fabrixa logo), cream #fffbf5, Nunito Sans 900 headings, Oswald for the logo wordmark.
 - EN/Bengali toggle: `data-i` keys, Bengali strings in the `BN` object.
 - Messenger: set `FB_PAGE` in the script to the Facebook page username; until then buttons open a Facebook search for Fabrixa.
-- Images: `img/p<n>.webp`, Unsplash License, IDs in `CREDITS.md`. The old Northfold store page is in git history (commit e389d20).
+- Images: `img/mb/<mondaybd product id>.jpg`, from the client brand mondaybd.com (permission confirmed by Sami). No stock/internet photos. Cap photos to come as img/mb/cap1-3.jpg (cards auto-hide if missing). Product data lives in the `PRODUCTS` array.
