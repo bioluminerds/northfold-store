@@ -349,6 +349,7 @@ const modal=document.getElementById('modal');
 document.getElementById('mx').onclick=()=>modal.classList.remove('open');
 modal.onclick=e=>{if(e.target===modal)modal.classList.remove('open');};
 addEventListener('keydown',e=>{if(e.key=='Escape')modal.classList.remove('open');});
+PRODUCTS.filter(p=>p.cap).forEach(p=>{p.missing=true;const i=new Image();i.onload=()=>{p.missing=false;drawTabs();drawCards();};i.src=p.img;});
 drawTabs();drawCards();
 
 // menu
