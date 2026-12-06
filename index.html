@@ -325,10 +325,10 @@ footer h3 a:hover{color:var(--accent)}
 <button class="top" id="top" aria-label="Back to top">↑</button>
 
 <script>
-// Set this to the Facebook page username (facebook.com/<name>) to make Messenger buttons open the chat directly.
-const FB_PAGE = "";
-const fbUrl = FB_PAGE ? "https://www.facebook.com/" + FB_PAGE : "https://www.facebook.com/search/top?q=Fabrixa";
-const msUrl = FB_PAGE ? "https://m.me/" + FB_PAGE : fbUrl;
+// Fabrixa Facebook page (numeric id). Messenger opens m.me/<id>.
+const FB_ID = "61587824068787";
+const fbUrl = "https://www.facebook.com/profile.php?id=" + FB_ID;
+const msUrl = "https://m.me/" + FB_ID;
 document.getElementById('msg').href = msUrl;
 document.getElementById('fb').href = fbUrl;
 document.getElementById('ms').href = msUrl;
