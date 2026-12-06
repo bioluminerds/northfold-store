@@ -1,5 +1,3 @@
 # Photo credits
 
-All product photos are from mondaybd.com (MONDAY Clothing), the client's own brand, used with the client's permission. Files in `img/mb/` are named by the mondaybd.com product id.
-
-Cap photos (`img/mb/cap1-7.webp`) were supplied by Fabrixa.
+All product, hero and footer photos in `img/cat/` were supplied by Fabrixa (Sami), one gallery per category. Brand logos on some garments were retouched out at Fabrixa's request.
